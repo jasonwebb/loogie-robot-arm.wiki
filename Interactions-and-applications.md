@@ -5,3 +5,5 @@
 ## Application concepts
 * CNC milling of foam using lightweight rotary tool or extension
 * 3D printing
+  * Conventional orthogonal FDM
+  * Conformal printing
