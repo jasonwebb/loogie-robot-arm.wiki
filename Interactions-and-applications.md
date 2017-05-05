@@ -7,3 +7,4 @@
 * 3D printing
   * Conventional orthogonal FDM
   * Conformal printing
+* Performance - collaborate with puppeteer or dancer/choreographer to create movements using 3D mouse or other interface.
