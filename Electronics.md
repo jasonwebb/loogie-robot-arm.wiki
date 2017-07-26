@@ -1,10 +1,14 @@
 ## Gearmotors
-* Make/model
-* Steps per revolution
-* Voltage
-* Current rating
-* Torque rating
+### Shoulder, elbow, wrist (bend)
+* Make/model = Pittman GM9413G937-R3
+* Voltage = 24VDC
+* Current rating _needs to be tested_
+* Gear reduction ratio = 127.7:1
 * Datasheet
+
+### Wrist (rotate)
+
+### Base
 
 ## Encoders
 
