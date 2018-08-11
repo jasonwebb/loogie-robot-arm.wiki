@@ -1,5 +1,5 @@
 ## Gearmotors
-### Shoulder, elbow, wrist (bend)
+### Used for Base, shoulder, elbow, and wrist (bend)
 * Make/model = Pittman GM9413G937-R3
 * Voltage = 24VDC
 * Current rating _needs to be tested_
