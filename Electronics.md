@@ -8,8 +8,6 @@
 
 ### Wrist (rotate)
 
-### Base
-
 ## Encoders
 
 ## Endstops
