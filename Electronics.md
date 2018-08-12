@@ -12,8 +12,8 @@
 
 ## Endstops
 
-## DB25 port
+## DB37 port
 * Pinout
 
-## DB17 port
+## DB15 port
 * Pinout
