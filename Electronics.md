@@ -17,6 +17,9 @@
 ## Encoders
 
 ### Used for base, shoulder, elbow, and wrist (bend)
+* Part number = HEDS-9100 C00
+* Counts per revolution (CPR) = 100
+* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/Encoder%20-%20HEDS-9100.pdf)
 
 ### Wrist (rotate)
 
