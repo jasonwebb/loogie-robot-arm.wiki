@@ -13,7 +13,7 @@
 ## Endstops
 
 ## DB37 port
-* Pinout
+![DB37 pinout](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/images/DB37%20pinout.png?raw=true)
 
 ## DB15 port
-* Pinout
+![DB15 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/DB15%20pinout.png)
