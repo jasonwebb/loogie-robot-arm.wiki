@@ -2,9 +2,9 @@
 ### Used for Base, shoulder, elbow, and wrist (bend)
 * Make/model = Pittman GM9413G937-R3
 * Voltage = 24VDC
-* Current rating _needs to be tested_
+* Current rating = 1.4A (max)
 * Gear reduction ratio = 127.7:1
-* Datasheet
+* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20-%20GM9413-1.pdf)
 
 ### Wrist (rotate)
 
