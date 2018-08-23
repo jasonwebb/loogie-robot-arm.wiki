@@ -4,7 +4,7 @@
 * Voltage = 24VDC
 * Current rating = 1.4A (max)
 * Gear reduction ratio = 127.7:1
-* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20-%20GM9413-1.pdf)
+* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20(large)%20-%20GM9413-1.pdf)
 
 ### Wrist (rotate)
 
