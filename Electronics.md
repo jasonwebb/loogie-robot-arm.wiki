@@ -8,6 +8,12 @@
 
 ### Wrist (rotate)
 
+* Make/model = Pittman GM8712F255-R2
+* Voltage = 24VDC
+* Current rating = 1.76A (max)
+* Gear reduction ratio = 60.5:1
+* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20(small)%20-%20GM8712-21.pdf)
+
 ## Encoders
 
 ## Endstops
