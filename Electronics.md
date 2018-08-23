@@ -1,5 +1,5 @@
 ## Gearmotors
-### Used for Base, shoulder, elbow, and wrist (bend)
+### Used for base, shoulder, elbow, and wrist (bend)
 * Make/model = Pittman GM9413G937-R3
 * Voltage = 24VDC
 * Current rating = 1.4A (max)
@@ -15,6 +15,14 @@
 * [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20(small)%20-%20GM8712-21.pdf)
 
 ## Encoders
+
+### Used for base, shoulder, elbow, and wrist (bend)
+
+### Wrist (rotate)
+
+* Part number = HEDS-5500 C04
+* Counts per revolution (CPR) = 100
+* [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/Encoder%20-%20HEDS-5500.pdf)
 
 ## Endstops
 
