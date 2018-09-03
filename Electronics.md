@@ -29,6 +29,8 @@
 
 ## Endstops
 
+* All endstops are N.C. (normally-closed).
+
 ## DB37 port
 ![DB37 pinout](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/images/DB37%20pinout.png?raw=true)
 
