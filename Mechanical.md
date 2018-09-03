@@ -8,7 +8,12 @@ All belts use the **HTD (3mm)** profile.
 ## Pulleys
 
 * Tooth profile: HTD (3mm)
-* Number of teeth: 21
+* Number of teeth: 20
+* Outside diameter: 18.30mm
+* Pitch diameter: 19.10mm
+* Bore size: 6mm
+
+May be [A 6A23M020DF0906](http://shop.sdp-si.com/catalog/product/?id=A_6A23M020DF0906) from SDP/SI.
 
 ## Base
 
