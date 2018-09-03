@@ -1,12 +1,17 @@
+<p align="center">
+  <em>Quick links</em><br>
+  <a href="#gearmotors">Gearmotors</a> - <a href="#encoders">Encoders</a> - <a href="#endstops">Endstops</a> - <a href="#db37-port">DB37 port</a> - <a href="#db15-port">DB15 port</a>
+</p>
+
 ## Gearmotors
-### Used for base, shoulder, elbow, and wrist (bend)
+#### Used for base, shoulder, elbow, and wrist (bend)
 * Make/model = Pittman GM9413G937-R3
 * Voltage = 24VDC
 * Current rating = 1.4A (max)
 * Gear reduction ratio = 127.7:1
 * [Datasheet](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/datasheets/DC%20gearmotor%20(large)%20-%20GM9413-1.pdf)
 
-### Wrist (rotate)
+#### Wrist (rotate)
 
 * Make/model = Pittman GM8712F255-R2
 * Voltage = 24VDC
