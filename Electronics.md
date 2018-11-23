@@ -1,6 +1,6 @@
 <p align="center">
   <em>Quick links</em><br>
-  <a href="#gearmotors">Gearmotors</a> - <a href="#encoders">Encoders</a> - <a href="#endstops">Endstops</a> - <a href="#db37-port">DB37 port</a> - <a href="#db15-port">DB15 port</a>
+  <a href="#gearmotors">Gearmotors</a> - <a href="#encoders">Encoders</a> - <a href="#endstops">Endstops</a> - <a href="#db37-port">DB37 port</a> - <a href="#db15-port">DB15 port</a> - <a href="#motor-controllers">Motor controllers</a>
 </p>
 
 ## Gearmotors
@@ -41,3 +41,9 @@
 
 ## DB15 port
 ![DB15 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/DB15%20pinout.png)
+
+## Motor controllers
+
+Closed-loop control of the gearmotors is handled by a set of [RoboClaw 2x7A](http://www.basicmicro.com/Roboclaw-2x7A-Motor-Controller_p_13.html) drivers from Basicmicro.
+
+Each motor controller allows for robust PID-based position control of up to two motors using real-time feedback from the quadrature encoders. In this project I plan to network these controllers to a single microcontroller and communicate with them via the provided "packet serial" interface. 
