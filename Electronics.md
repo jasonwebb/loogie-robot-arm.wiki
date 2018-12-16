@@ -37,10 +37,10 @@
 * All endstops are N.C. (normally-closed).
 
 ## DB37 port
-![DB37 pinout](https://github.com/jasonwebb/loogie-robot-arm/blob/master/docs/images/DB37%20pinout.png?raw=true)
+![DB37 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/db37-pin-mapping.png)
 
 ## DB15 port
-![DB15 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/DB15%20pinout.png)
+![DB15 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/db15-pin-mapping.png)
 
 ## Motor controllers
 
