@@ -36,6 +36,16 @@
 
 * All endstops are N.C. (normally-closed).
 
+## Motor numbering
+In various diagrams you'll see numbers used to identify motors. Here's how those numbers correspond to the motors:
+
+* Motor 1 = gripper
+* Motor 2 = wrist rotate
+* Motor 3 = wrist bend
+* Motor 4 = elbow
+* Motor 5 = shoulder
+* Motor 6 = base
+
 ## DB37 port
 ![DB37 pinout](https://raw.githubusercontent.com/jasonwebb/loogie-robot-arm/master/docs/images/db37-pin-mapping.png)
 
