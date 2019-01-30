@@ -1,6 +1,6 @@
 <p align="center">
   <em>Quick links</em><br>
-  <a href="#gearmotors">Gearmotors</a> - <a href="#encoders">Encoders</a> - <a href="#endstops">Endstops</a> - <a href="#db37-port">DB37 port</a> - <a href="#db15-port">DB15 port</a> - <a href="#motor-controllers">Motor controllers</a>
+  <a href="#gearmotors">Gearmotors</a> - <a href="#encoders">Encoders</a> - <a href="#endstops">Endstops</a> - <a href="#motor-numbering">Motor numbering</a> - <a href="#db37-port">DB37 port</a> - <a href="#db15-port">DB15 port</a> - <a href="#motor-controllers">Motor controllers</a>
 </p>
 
 ## Gearmotors
